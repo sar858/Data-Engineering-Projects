@@ -1,10 +1,10 @@
 # Data Engineering Projects
 
-Welcome to the **ProjectPro Data Engineering Projects Repository**! This repository is designed for aspiring and experienced data engineers who want to master the essential skills required to build scalable data solutions. Whether you're learning to design **ETL pipelines**, work with **big data technologies**, or optimize **data warehouses**, this repository provides hands-on, real-world projects to enhance your expertise.
+Welcome to the ProjectPro Data Engineering Projects Repository! This repository is designed for aspiring and experienced data engineers who want to master the essential skills required to build scalable data solutions. Whether you're learning to design **ETL pipelines**, work with **big data technologies**, or optimize **data warehouses**, this repository provides hands-on, real-world projects to enhance your expertise.
 
 ## Introduction
 
-Data Engineering is a critical field that involves the design, development, and maintenance of **data infrastructure**. This repository equips you with **practical experience in cloud platforms like AWS, Azure, and GCP**, covering topics such as **streaming data, ETL pipelines, and real-time analytics**. With **over 33 projects**, you'll gain industry-relevant skills to tackle data engineering challenges confidently.
+Data Engineering is a critical field that involves the design, development, and maintenance of data infrastructure. This repository equips you with **practical experience in cloud platforms like AWS, Azure, and GCP, covering topics such as **streaming data, ETL pipelines, and real-time analytics**. With **over 33 projects**, you'll gain industry-relevant skills to tackle data engineering challenges confidently.
 
 ## Projects
 Explore real-world **Data Engineering projects** covering **cloud-based data pipelines, streaming analytics, ETL processes, and data lake management**. Each project includes a **structured dataset** to help you practice with real-world data scenarios.
